@@ -72,7 +72,7 @@
           },
           {
             "period": 2,
-            "subject": "영어",
+            "subject": "역사",
             "teacher": "",
             "replaced": false,
             "original": null,
@@ -108,7 +108,7 @@
           },
           {
             "period": 6,
-            "subject": "역사",
+            "subject": "영어",
             "teacher": "",
             "replaced": false,
             "original": null,
@@ -303,7 +303,7 @@
           }
         ]
       ],
-      "update_date": "2026-12-03",
+      "update_date": "2026-12-04",
       "week_start": "20261130",
       "days": [
         {
@@ -644,7 +644,7 @@
           }
         ]
       ],
-      "update_date": "2026-12-03",
+      "update_date": "2026-12-04",
       "week_start": "20261207",
       "days": [
         {
@@ -686,5 +686,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-03T13:25:02.546919+00:00"
+  "updatedAt": "2026-12-04T08:36:58.942799+00:00"
 }
