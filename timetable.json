@@ -72,7 +72,7 @@
           },
           {
             "period": 2,
-            "subject": "역사",
+            "subject": "영어",
             "teacher": "",
             "replaced": false,
             "original": null,
@@ -108,7 +108,7 @@
           },
           {
             "period": 6,
-            "subject": "영어",
+            "subject": "역사",
             "teacher": "",
             "replaced": false,
             "original": null,
@@ -300,36 +300,56 @@
             "original": null,
             "cancelled": false,
             "makeup": false
+          },
+          {
+            "period": 7,
+            "subject": "자율·자치활동",
+            "teacher": "",
+            "replaced": false,
+            "original": null,
+            "cancelled": false,
+            "makeup": false
           }
         ]
       ],
       "update_date": "2026-12-06",
-      "week_start": "20261130",
+      "week_start": "20261207",
       "days": [
         {
-          "date": "20261130",
+          "date": "20261207",
           "closed": false,
-          "events": []
+          "events": [
+            "기말고사(1,2)"
+          ]
         },
         {
-          "date": "20261201",
+          "date": "20261208",
           "closed": false,
-          "events": []
+          "events": [
+            "기말고사(1,2)"
+          ]
         },
         {
-          "date": "20261202",
+          "date": "20261209",
           "closed": false,
-          "events": []
+          "events": [
+            "기말고사(1,2)"
+          ]
         },
         {
-          "date": "20261203",
+          "date": "20261210",
           "closed": false,
-          "events": []
+          "events": [
+            "학자시 주간"
+          ]
         },
         {
-          "date": "20261204",
+          "date": "20261211",
           "closed": false,
-          "events": []
+          "events": [
+            "학급자치",
+            "학자시 주간"
+          ]
         }
       ]
     },
@@ -632,59 +652,49 @@
             "original": null,
             "cancelled": false,
             "makeup": false
-          },
-          {
-            "period": 7,
-            "subject": "자율·자치활동",
-            "teacher": "",
-            "replaced": false,
-            "original": null,
-            "cancelled": false,
-            "makeup": false
           }
         ]
       ],
       "update_date": "2026-12-06",
-      "week_start": "20261207",
+      "week_start": "20261214",
       "days": [
         {
-          "date": "20261207",
-          "closed": false,
-          "events": [
-            "기말고사(1,2)"
-          ]
-        },
-        {
-          "date": "20261208",
-          "closed": false,
-          "events": [
-            "기말고사(1,2)"
-          ]
-        },
-        {
-          "date": "20261209",
-          "closed": false,
-          "events": [
-            "기말고사(1,2)"
-          ]
-        },
-        {
-          "date": "20261210",
+          "date": "20261214",
           "closed": false,
           "events": [
             "학자시 주간"
           ]
         },
         {
-          "date": "20261211",
+          "date": "20261215",
           "closed": false,
           "events": [
-            "학급자치",
+            "학자시 주간"
+          ]
+        },
+        {
+          "date": "20261216",
+          "closed": false,
+          "events": [
+            "학자시 주간"
+          ]
+        },
+        {
+          "date": "20261217",
+          "closed": false,
+          "events": [
+            "학자시 주간"
+          ]
+        },
+        {
+          "date": "20261218",
+          "closed": false,
+          "events": [
             "학자시 주간"
           ]
         }
       ]
     }
   },
-  "updatedAt": "2026-12-06T00:03:41.561356+00:00"
+  "updatedAt": "2026-12-06T17:08:42.149077+00:00"
 }
