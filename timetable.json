@@ -300,54 +300,44 @@
             "original": null,
             "cancelled": false,
             "makeup": false
-          },
-          {
-            "period": 7,
-            "subject": "자율·자치활동",
-            "teacher": "",
-            "replaced": false,
-            "original": null,
-            "cancelled": false,
-            "makeup": false
           }
         ]
       ],
       "update_date": "2026-12-13",
-      "week_start": "20261207",
+      "week_start": "20261214",
       "days": [
         {
-          "date": "20261207",
-          "closed": false,
-          "events": [
-            "기말고사(1,2)"
-          ]
-        },
-        {
-          "date": "20261208",
-          "closed": false,
-          "events": [
-            "기말고사(1,2)"
-          ]
-        },
-        {
-          "date": "20261209",
-          "closed": false,
-          "events": [
-            "기말고사(1,2)"
-          ]
-        },
-        {
-          "date": "20261210",
+          "date": "20261214",
           "closed": false,
           "events": [
             "학자시 주간"
           ]
         },
         {
-          "date": "20261211",
+          "date": "20261215",
           "closed": false,
           "events": [
-            "학급자치",
+            "학자시 주간"
+          ]
+        },
+        {
+          "date": "20261216",
+          "closed": false,
+          "events": [
+            "학자시 주간"
+          ]
+        },
+        {
+          "date": "20261217",
+          "closed": false,
+          "events": [
+            "학자시 주간"
+          ]
+        },
+        {
+          "date": "20261218",
+          "closed": false,
+          "events": [
             "학자시 주간"
           ]
         }
@@ -525,63 +515,7 @@
           },
           {
             "period": 6,
-            "subject": "기술·가정",
-            "teacher": "",
-            "replaced": false,
-            "original": null,
-            "cancelled": false,
-            "makeup": false
-          }
-        ],
-        [
-          {
-            "period": 1,
-            "subject": "역사",
-            "teacher": "",
-            "replaced": false,
-            "original": null,
-            "cancelled": false,
-            "makeup": false
-          },
-          {
-            "period": 2,
-            "subject": "한문",
-            "teacher": "",
-            "replaced": false,
-            "original": null,
-            "cancelled": false,
-            "makeup": false
-          },
-          {
-            "period": 3,
-            "subject": "미술",
-            "teacher": "",
-            "replaced": false,
-            "original": null,
-            "cancelled": false,
-            "makeup": false
-          },
-          {
-            "period": 4,
-            "subject": "과학",
-            "teacher": "",
-            "replaced": false,
-            "original": null,
-            "cancelled": false,
-            "makeup": false
-          },
-          {
-            "period": 5,
-            "subject": "수학",
-            "teacher": "",
-            "replaced": false,
-            "original": null,
-            "cancelled": false,
-            "makeup": false
-          },
-          {
-            "period": 6,
-            "subject": "국어",
+            "subject": "동아리활동",
             "teacher": "",
             "replaced": false,
             "original": null,
@@ -590,7 +524,7 @@
           },
           {
             "period": 7,
-            "subject": "체육",
+            "subject": "동아리활동",
             "teacher": "",
             "replaced": false,
             "original": null,
@@ -601,7 +535,7 @@
         [
           {
             "period": 1,
-            "subject": "과학",
+            "subject": "동아리활동",
             "teacher": "",
             "replaced": false,
             "original": null,
@@ -610,7 +544,7 @@
           },
           {
             "period": 2,
-            "subject": "기술·가정",
+            "subject": "동아리활동",
             "teacher": "",
             "replaced": false,
             "original": null,
@@ -619,7 +553,7 @@
           },
           {
             "period": 3,
-            "subject": "도덕",
+            "subject": "동아리활동",
             "teacher": "",
             "replaced": false,
             "original": null,
@@ -628,7 +562,7 @@
           },
           {
             "period": 4,
-            "subject": "수학",
+            "subject": "동아리활동",
             "teacher": "",
             "replaced": false,
             "original": null,
@@ -637,7 +571,7 @@
           },
           {
             "period": 5,
-            "subject": "한문",
+            "subject": "동아리활동",
             "teacher": "",
             "replaced": false,
             "original": null,
@@ -646,55 +580,63 @@
           },
           {
             "period": 6,
-            "subject": "영어",
+            "subject": "동아리활동",
             "teacher": "",
             "replaced": false,
             "original": null,
             "cancelled": false,
             "makeup": false
           }
-        ]
+        ],
+        []
       ],
       "update_date": "2026-12-13",
-      "week_start": "20261214",
+      "week_start": "20261221",
       "days": [
         {
-          "date": "20261214",
+          "date": "20261221",
           "closed": false,
           "events": [
-            "학자시 주간"
+            "학자시 주간",
+            "수학주간"
           ]
         },
         {
-          "date": "20261215",
+          "date": "20261222",
           "closed": false,
           "events": [
-            "학자시 주간"
+            "학자시 주간",
+            "수학주간"
           ]
         },
         {
-          "date": "20261216",
+          "date": "20261223",
           "closed": false,
           "events": [
-            "학자시 주간"
+            "동아리활동",
+            "학자시 주간",
+            "수학주간"
           ]
         },
         {
-          "date": "20261217",
+          "date": "20261224",
           "closed": false,
           "events": [
-            "학자시 주간"
+            "동아리발표회",
+            "학자시 주간",
+            "수학주간"
           ]
         },
         {
-          "date": "20261218",
-          "closed": false,
+          "date": "20261225",
+          "closed": true,
           "events": [
-            "학자시 주간"
+            "학자시 주간",
+            "성탄절"
           ]
         }
       ]
     }
   },
-  "updatedAt": "2026-12-13T02:53:39.864523+00:00"
+  "updatedAt": "2026-12-13T17:41:14.316257+00:00"
 }
