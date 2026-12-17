@@ -128,12 +128,12 @@
         [
           {
             "period": 1,
-            "subject": "역사",
+            "subject": "[보강]역사",
             "teacher": "",
             "replaced": false,
             "original": null,
             "cancelled": false,
-            "makeup": false
+            "makeup": true
           },
           {
             "period": 2,
@@ -267,7 +267,7 @@
           },
           {
             "period": 3,
-            "subject": "도덕",
+            "subject": "수학",
             "teacher": "",
             "replaced": false,
             "original": null,
@@ -276,7 +276,7 @@
           },
           {
             "period": 4,
-            "subject": "수학",
+            "subject": "도덕",
             "teacher": "",
             "replaced": false,
             "original": null,
@@ -303,7 +303,7 @@
           }
         ]
       ],
-      "update_date": "2026-12-17",
+      "update_date": "2026-12-18",
       "week_start": "20261214",
       "days": [
         {
@@ -590,7 +590,7 @@
         ],
         []
       ],
-      "update_date": "2026-12-17",
+      "update_date": "2026-12-18",
       "week_start": "20261221",
       "days": [
         {
@@ -638,5 +638,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-16T21:43:44.655049+00:00"
+  "updatedAt": "2026-12-17T21:13:13.082437+00:00"
 }
