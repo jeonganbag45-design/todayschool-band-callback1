@@ -258,12 +258,12 @@
           },
           {
             "period": 2,
-            "subject": "기술·가정",
+            "subject": "[보강]기술·가정",
             "teacher": "",
             "replaced": false,
             "original": null,
             "cancelled": false,
-            "makeup": false
+            "makeup": true
           },
           {
             "period": 3,
@@ -303,7 +303,7 @@
           }
         ]
       ],
-      "update_date": "2026-12-18",
+      "update_date": "2026-12-19",
       "week_start": "20261214",
       "days": [
         {
@@ -590,7 +590,7 @@
         ],
         []
       ],
-      "update_date": "2026-12-18",
+      "update_date": "2026-12-19",
       "week_start": "20261221",
       "days": [
         {
@@ -638,5 +638,5 @@
       ]
     }
   },
-  "updatedAt": "2026-12-17T21:13:13.082437+00:00"
+  "updatedAt": "2026-12-18T18:54:21.639833+00:00"
 }
