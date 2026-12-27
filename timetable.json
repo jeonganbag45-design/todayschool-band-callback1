@@ -52,300 +52,6 @@
           },
           {
             "period": 6,
-            "subject": "체육",
-            "teacher": "",
-            "replaced": false,
-            "original": null,
-            "cancelled": false,
-            "makeup": false
-          }
-        ],
-        [
-          {
-            "period": 1,
-            "subject": "동아리활동",
-            "teacher": "",
-            "replaced": false,
-            "original": null,
-            "cancelled": false,
-            "makeup": false
-          },
-          {
-            "period": 2,
-            "subject": "영어",
-            "teacher": "",
-            "replaced": false,
-            "original": null,
-            "cancelled": false,
-            "makeup": false
-          },
-          {
-            "period": 3,
-            "subject": "국어",
-            "teacher": "",
-            "replaced": false,
-            "original": null,
-            "cancelled": false,
-            "makeup": false
-          },
-          {
-            "period": 4,
-            "subject": "과학",
-            "teacher": "",
-            "replaced": false,
-            "original": null,
-            "cancelled": false,
-            "makeup": false
-          },
-          {
-            "period": 5,
-            "subject": "수학",
-            "teacher": "",
-            "replaced": false,
-            "original": null,
-            "cancelled": false,
-            "makeup": false
-          },
-          {
-            "period": 6,
-            "subject": "역사",
-            "teacher": "",
-            "replaced": false,
-            "original": null,
-            "cancelled": false,
-            "makeup": false
-          },
-          {
-            "period": 7,
-            "subject": "미술",
-            "teacher": "",
-            "replaced": false,
-            "original": null,
-            "cancelled": false,
-            "makeup": false
-          }
-        ],
-        [
-          {
-            "period": 1,
-            "subject": "역사",
-            "teacher": "",
-            "replaced": false,
-            "original": null,
-            "cancelled": false,
-            "makeup": false
-          },
-          {
-            "period": 2,
-            "subject": "체육",
-            "teacher": "",
-            "replaced": false,
-            "original": null,
-            "cancelled": false,
-            "makeup": false
-          },
-          {
-            "period": 3,
-            "subject": "진로활동",
-            "teacher": "",
-            "replaced": false,
-            "original": null,
-            "cancelled": false,
-            "makeup": false
-          },
-          {
-            "period": 4,
-            "subject": "국어",
-            "teacher": "",
-            "replaced": false,
-            "original": null,
-            "cancelled": false,
-            "makeup": false
-          },
-          {
-            "period": 5,
-            "subject": "기술·가정",
-            "teacher": "",
-            "replaced": false,
-            "original": null,
-            "cancelled": false,
-            "makeup": false
-          },
-          {
-            "period": 6,
-            "subject": "동아리활동",
-            "teacher": "",
-            "replaced": false,
-            "original": null,
-            "cancelled": false,
-            "makeup": false
-          },
-          {
-            "period": 7,
-            "subject": "동아리활동",
-            "teacher": "",
-            "replaced": false,
-            "original": null,
-            "cancelled": false,
-            "makeup": false
-          }
-        ],
-        [
-          {
-            "period": 1,
-            "subject": "동아리활동",
-            "teacher": "",
-            "replaced": false,
-            "original": null,
-            "cancelled": false,
-            "makeup": false
-          },
-          {
-            "period": 2,
-            "subject": "동아리활동",
-            "teacher": "",
-            "replaced": false,
-            "original": null,
-            "cancelled": false,
-            "makeup": false
-          },
-          {
-            "period": 3,
-            "subject": "동아리활동",
-            "teacher": "",
-            "replaced": false,
-            "original": null,
-            "cancelled": false,
-            "makeup": false
-          },
-          {
-            "period": 4,
-            "subject": "동아리활동",
-            "teacher": "",
-            "replaced": false,
-            "original": null,
-            "cancelled": false,
-            "makeup": false
-          },
-          {
-            "period": 5,
-            "subject": "동아리활동",
-            "teacher": "",
-            "replaced": false,
-            "original": null,
-            "cancelled": false,
-            "makeup": false
-          },
-          {
-            "period": 6,
-            "subject": "동아리활동",
-            "teacher": "",
-            "replaced": false,
-            "original": null,
-            "cancelled": false,
-            "makeup": false
-          }
-        ],
-        []
-      ],
-      "update_date": "2026-12-27",
-      "week_start": "20261221",
-      "days": [
-        {
-          "date": "20261221",
-          "closed": false,
-          "events": [
-            "학자시 주간",
-            "수학주간"
-          ]
-        },
-        {
-          "date": "20261222",
-          "closed": false,
-          "events": [
-            "학자시 주간",
-            "수학주간"
-          ]
-        },
-        {
-          "date": "20261223",
-          "closed": false,
-          "events": [
-            "동아리활동",
-            "학자시 주간",
-            "수학주간"
-          ]
-        },
-        {
-          "date": "20261224",
-          "closed": false,
-          "events": [
-            "동아리발표회",
-            "학자시 주간",
-            "수학주간"
-          ]
-        },
-        {
-          "date": "20261225",
-          "closed": true,
-          "events": [
-            "학자시 주간",
-            "성탄절"
-          ]
-        }
-      ]
-    },
-    "1": {
-      "day_time": [],
-      "timetable": [
-        [
-          {
-            "period": 1,
-            "subject": "도덕",
-            "teacher": "",
-            "replaced": false,
-            "original": null,
-            "cancelled": false,
-            "makeup": false
-          },
-          {
-            "period": 2,
-            "subject": "과학",
-            "teacher": "",
-            "replaced": false,
-            "original": null,
-            "cancelled": false,
-            "makeup": false
-          },
-          {
-            "period": 3,
-            "subject": "기술·가정",
-            "teacher": "",
-            "replaced": false,
-            "original": null,
-            "cancelled": false,
-            "makeup": false
-          },
-          {
-            "period": 4,
-            "subject": "국어",
-            "teacher": "",
-            "replaced": false,
-            "original": null,
-            "cancelled": false,
-            "makeup": false
-          },
-          {
-            "period": 5,
-            "subject": "영어",
-            "teacher": "",
-            "replaced": false,
-            "original": null,
-            "cancelled": false,
-            "makeup": false
-          },
-          {
-            "period": 6,
             "subject": "동아리활동",
             "teacher": "",
             "replaced": false,
@@ -579,7 +285,7 @@
           }
         ]
       ],
-      "update_date": "2026-12-27",
+      "update_date": "2026-12-28",
       "week_start": "20261228",
       "days": [
         {
@@ -620,7 +326,349 @@
           ]
         }
       ]
+    },
+    "1": {
+      "day_time": [],
+      "timetable": [
+        [
+          {
+            "period": 1,
+            "subject": "겨울방학",
+            "teacher": "",
+            "replaced": false,
+            "original": null,
+            "cancelled": false,
+            "makeup": false
+          },
+          {
+            "period": 2,
+            "subject": "겨울방학",
+            "teacher": "",
+            "replaced": false,
+            "original": null,
+            "cancelled": false,
+            "makeup": false
+          },
+          {
+            "period": 3,
+            "subject": "겨울방학",
+            "teacher": "",
+            "replaced": false,
+            "original": null,
+            "cancelled": false,
+            "makeup": false
+          },
+          {
+            "period": 4,
+            "subject": "겨울방학",
+            "teacher": "",
+            "replaced": false,
+            "original": null,
+            "cancelled": false,
+            "makeup": false
+          },
+          {
+            "period": 5,
+            "subject": "겨울방학",
+            "teacher": "",
+            "replaced": false,
+            "original": null,
+            "cancelled": false,
+            "makeup": false
+          },
+          {
+            "period": 6,
+            "subject": "겨울방학",
+            "teacher": "",
+            "replaced": false,
+            "original": null,
+            "cancelled": false,
+            "makeup": false
+          }
+        ],
+        [
+          {
+            "period": 1,
+            "subject": "겨울방학",
+            "teacher": "",
+            "replaced": false,
+            "original": null,
+            "cancelled": false,
+            "makeup": false
+          },
+          {
+            "period": 2,
+            "subject": "겨울방학",
+            "teacher": "",
+            "replaced": false,
+            "original": null,
+            "cancelled": false,
+            "makeup": false
+          },
+          {
+            "period": 3,
+            "subject": "겨울방학",
+            "teacher": "",
+            "replaced": false,
+            "original": null,
+            "cancelled": false,
+            "makeup": false
+          },
+          {
+            "period": 4,
+            "subject": "겨울방학",
+            "teacher": "",
+            "replaced": false,
+            "original": null,
+            "cancelled": false,
+            "makeup": false
+          },
+          {
+            "period": 5,
+            "subject": "겨울방학",
+            "teacher": "",
+            "replaced": false,
+            "original": null,
+            "cancelled": false,
+            "makeup": false
+          },
+          {
+            "period": 6,
+            "subject": "겨울방학",
+            "teacher": "",
+            "replaced": false,
+            "original": null,
+            "cancelled": false,
+            "makeup": false
+          },
+          {
+            "period": 7,
+            "subject": "겨울방학",
+            "teacher": "",
+            "replaced": false,
+            "original": null,
+            "cancelled": false,
+            "makeup": false
+          }
+        ],
+        [
+          {
+            "period": 1,
+            "subject": "겨울방학",
+            "teacher": "",
+            "replaced": false,
+            "original": null,
+            "cancelled": false,
+            "makeup": false
+          },
+          {
+            "period": 2,
+            "subject": "겨울방학",
+            "teacher": "",
+            "replaced": false,
+            "original": null,
+            "cancelled": false,
+            "makeup": false
+          },
+          {
+            "period": 3,
+            "subject": "겨울방학",
+            "teacher": "",
+            "replaced": false,
+            "original": null,
+            "cancelled": false,
+            "makeup": false
+          },
+          {
+            "period": 4,
+            "subject": "겨울방학",
+            "teacher": "",
+            "replaced": false,
+            "original": null,
+            "cancelled": false,
+            "makeup": false
+          },
+          {
+            "period": 5,
+            "subject": "겨울방학",
+            "teacher": "",
+            "replaced": false,
+            "original": null,
+            "cancelled": false,
+            "makeup": false
+          },
+          {
+            "period": 6,
+            "subject": "겨울방학",
+            "teacher": "",
+            "replaced": false,
+            "original": null,
+            "cancelled": false,
+            "makeup": false
+          }
+        ],
+        [
+          {
+            "period": 1,
+            "subject": "겨울방학",
+            "teacher": "",
+            "replaced": false,
+            "original": null,
+            "cancelled": false,
+            "makeup": false
+          },
+          {
+            "period": 2,
+            "subject": "겨울방학",
+            "teacher": "",
+            "replaced": false,
+            "original": null,
+            "cancelled": false,
+            "makeup": false
+          },
+          {
+            "period": 3,
+            "subject": "겨울방학",
+            "teacher": "",
+            "replaced": false,
+            "original": null,
+            "cancelled": false,
+            "makeup": false
+          },
+          {
+            "period": 4,
+            "subject": "겨울방학",
+            "teacher": "",
+            "replaced": false,
+            "original": null,
+            "cancelled": false,
+            "makeup": false
+          },
+          {
+            "period": 5,
+            "subject": "겨울방학",
+            "teacher": "",
+            "replaced": false,
+            "original": null,
+            "cancelled": false,
+            "makeup": false
+          },
+          {
+            "period": 6,
+            "subject": "겨울방학",
+            "teacher": "",
+            "replaced": false,
+            "original": null,
+            "cancelled": false,
+            "makeup": false
+          },
+          {
+            "period": 7,
+            "subject": "겨울방학",
+            "teacher": "",
+            "replaced": false,
+            "original": null,
+            "cancelled": false,
+            "makeup": false
+          }
+        ],
+        [
+          {
+            "period": 1,
+            "subject": "겨울방학",
+            "teacher": "",
+            "replaced": false,
+            "original": null,
+            "cancelled": false,
+            "makeup": false
+          },
+          {
+            "period": 2,
+            "subject": "겨울방학",
+            "teacher": "",
+            "replaced": false,
+            "original": null,
+            "cancelled": false,
+            "makeup": false
+          },
+          {
+            "period": 3,
+            "subject": "겨울방학",
+            "teacher": "",
+            "replaced": false,
+            "original": null,
+            "cancelled": false,
+            "makeup": false
+          },
+          {
+            "period": 4,
+            "subject": "겨울방학",
+            "teacher": "",
+            "replaced": false,
+            "original": null,
+            "cancelled": false,
+            "makeup": false
+          },
+          {
+            "period": 5,
+            "subject": "겨울방학",
+            "teacher": "",
+            "replaced": false,
+            "original": null,
+            "cancelled": false,
+            "makeup": false
+          },
+          {
+            "period": 6,
+            "subject": "겨울방학",
+            "teacher": "",
+            "replaced": false,
+            "original": null,
+            "cancelled": false,
+            "makeup": false
+          }
+        ]
+      ],
+      "update_date": "2026-12-28",
+      "week_start": "20270104",
+      "days": [
+        {
+          "date": "20270104",
+          "closed": true,
+          "events": [
+            "겨울방학"
+          ]
+        },
+        {
+          "date": "20270105",
+          "closed": true,
+          "events": [
+            "겨울방학"
+          ]
+        },
+        {
+          "date": "20270106",
+          "closed": true,
+          "events": [
+            "겨울방학"
+          ]
+        },
+        {
+          "date": "20270107",
+          "closed": true,
+          "events": [
+            "겨울방학"
+          ]
+        },
+        {
+          "date": "20270108",
+          "closed": true,
+          "events": [
+            "겨울방학"
+          ]
+        }
+      ]
     }
   },
-  "updatedAt": "2026-12-26T20:53:24.389600+00:00"
+  "updatedAt": "2026-12-27T19:46:37.793005+00:00"
 }
